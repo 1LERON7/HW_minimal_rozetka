@@ -1,24 +1,26 @@
-import logo from './logo.svg';
 import './App.css';
+import Iphone from './components/prod-iPhone';
+import Ball from './components/prod-ball';
+import Capibara from './components/prod-capibara';
+import Coffee from './components/prod-coffee';
+import MacBook from './components/prod-Macbook';
+import Nike from './components/prod-nike';
+import Ps5 from './components/prod-ps5';
 
 function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+
+  const item = [
+    <Ball/>,
+    <Capibara/>,
+    <Coffee/>,
+    <Iphone/>,
+    <MacBook/>,
+    <Nike/>,
+    <Ps5/>
+  ];
+  return (  
+        <div className='products'>{item}</div>
+
   );
 }
 

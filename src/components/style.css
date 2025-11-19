@@ -1,0 +1,30 @@
+img {
+    width: 150px;
+    padding-top: 25px;
+    padding-left: 25px;
+}
+
+
+.sale-price-product {
+    color: red;
+    margin: 0;
+}
+.todo-products{
+    display: flex;
+}
+.product {
+    width: 200px;
+    border: solid 1px;
+    border-radius: 15px;
+    margin: 8px;
+}
+
+.name-product {
+    text-align: center;
+    margin: 0;
+}
+
+.price-product {
+    padding: 8px;
+    margin: 0;
+}
